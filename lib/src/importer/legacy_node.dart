@@ -3,4 +3,5 @@
 // https://opensource.org/licenses/MIT.
 
 export 'legacy_node/interface.dart'
-    if (dart.library.js) 'legacy_node/implementation.dart';
+    if (dart.library.js) 'legacy_node/implementation.dart'
+    if (dart.library.js_interop) 'legacy_node/wasm.dart';
